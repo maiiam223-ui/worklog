@@ -1,0 +1,17 @@
+{
+  "name": "ตารางงาน — ไทยยูเนี่ยนไวร์",
+  "short_name": "ตารางงาน",
+  "description": "บันทึกตารางงานและแจ้งเตือนล่วงหน้า 1 วันก่อนวันเริ่มงาน",
+  "lang": "th",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6fa",
+  "theme_color": "#0b5fff",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
